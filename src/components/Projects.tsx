@@ -54,7 +54,7 @@ const Projects = () => {
       category: "Web",
       technologies: ["React", "Firebase", "CSS"],
       image: "🧠",
-      liveUrl: "https://brain-buzzz.netlify.app/",
+      liveUrl: "https://brainbuzzzz.netlify.app/",
       githubUrl: "#"
     },
     {
