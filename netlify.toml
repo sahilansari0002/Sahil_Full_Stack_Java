@@ -1,5 +1,5 @@
 # Serve a fixed Sahilverse release without replacing the original app source.
-# To upgrade, set revision to the new full commit SHA from sahilansari0002/sahilverse.
+# To upgrade, set revision to the new full commit SHA from sahilansari0002/sahilverse-developer-portfolio.
 [build]
   publish = "sahilverse-site"
   command = """
@@ -7,7 +7,7 @@
     revision=0b6d5ed960250f10673843cd7c2a9522bf348560
     tmp=$(mktemp -d)
     git init -q --bare "$tmp/source.git"
-    git --git-dir="$tmp/source.git" fetch -q --depth=1 https://github.com/sahilansari0002/sahilverse.git "$revision"
+    git --git-dir="$tmp/source.git" fetch -q --depth=1 https://github.com/sahilansari0002/sahilverse-developer-portfolio.git "$revision"
     git --git-dir="$tmp/source.git" archive -o "$tmp/site.tar" "$revision" index.html style.css script.js pointer.js 0.svg 1.svg 2.svg 3.svg 4.svg sa.svg assets
     mkdir -p sahilverse-site
     tar -xf "$tmp/site.tar" -C sahilverse-site
