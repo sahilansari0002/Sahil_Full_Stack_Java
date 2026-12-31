@@ -13,3 +13,53 @@
     tar -xf "$tmp/site.tar" -C sahilverse-site
     test -s sahilverse-site/index.html
   """
+
+[[redirects]]
+  from = "/projects"
+  to = "/#work"
+  status = 302
+
+[[redirects]]
+  from = "/work"
+  to = "/#work"
+  status = 302
+
+[[redirects]]
+  from = "/experience"
+  to = "/#journey"
+  status = 302
+
+[[redirects]]
+  from = "/volunteer"
+  to = "/#journey"
+  status = 302
+
+[[redirects]]
+  from = "/achievements"
+  to = "/#certificates"
+  status = 302
+
+[[redirects]]
+  from = "/home"
+  to = "/#home"
+  status = 302
+
+[[redirects]]
+  from = "/about"
+  to = "/#about"
+  status = 302
+
+[[redirects]]
+  from = "/skills"
+  to = "/#skills"
+  status = 302
+
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
+  status = 302
+
+[[redirects]]
+  from = "/hireflow"
+  to = "/#hireflow"
+  status = 302
